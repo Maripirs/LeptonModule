@@ -43,6 +43,6 @@ jobs:
         working-directory: software/raspberrypi_video
         run: make -C tests
 
-      - name: Build raspberrypi_qt
-        working-directory: software/raspberrypi_qt
-        run: qmake && make && test -x raspberrypi_qt
+      - name: Build v4l2lepton
+        working-directory: software/v4l2lepton
+        run: make && test -x v4l2lepton

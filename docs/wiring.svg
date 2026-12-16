@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="512" viewBox="0 0 760 512" font-family="Helvetica, Arial, sans-serif" font-size="15">
+<title>PureThermal Breakout Board to Raspberry Pi wiring, CS on CE0</title>
+<rect x="0" y="0" width="760" height="512" fill="#ffffff"/>
+<text x="40" y="36" font-size="17" font-weight="bold" fill="#111111">Breakout board</text>
+<text x="720" y="36" font-size="17" font-weight="bold" fill="#111111" text-anchor="end">Raspberry Pi 40-pin header</text>
+<rect x="40" y="60" width="170" height="364" rx="8" fill="#f3f3f3" stroke="#333333" stroke-width="1.5"/>
+<rect x="460" y="60" width="260" height="364" rx="8" fill="#f3f3f3" stroke="#333333" stroke-width="1.5"/>
+<text x="60" y="93" fill="#111111">VIN</text>
+<circle cx="210" cy="88" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<line x1="216" y1="88" x2="454" y2="88" stroke="#c62828" stroke-width="3"/>
+<circle cx="460" cy="88" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<text x="480" y="93" fill="#111111"><tspan font-weight="bold">Pin 1</tspan>  3V3 power</text>
+<text x="60" y="137" fill="#111111">SDA</text>
+<circle cx="210" cy="132" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<line x1="216" y1="132" x2="454" y2="132" stroke="#6a1b9a" stroke-width="3"/>
+<circle cx="460" cy="132" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<text x="480" y="137" fill="#111111"><tspan font-weight="bold">Pin 3</tspan>  GPIO2 (SDA)</text>
+<text x="60" y="181" fill="#111111">SCL</text>
+<circle cx="210" cy="176" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<line x1="216" y1="176" x2="454" y2="176" stroke="#8e24aa" stroke-width="3"/>
+<circle cx="460" cy="176" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<text x="480" y="181" fill="#111111"><tspan font-weight="bold">Pin 5</tspan>  GPIO3 (SCL)</text>
+<text x="60" y="225" fill="#111111">MOSI</text>
+<circle cx="210" cy="220" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<line x1="216" y1="220" x2="454" y2="220" stroke="#1565c0" stroke-width="3"/>
+<circle cx="460" cy="220" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<text x="480" y="225" fill="#111111"><tspan font-weight="bold">Pin 19</tspan>  GPIO10 (MOSI)</text>
+<text x="60" y="269" fill="#111111">MISO</text>
+<circle cx="210" cy="264" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<line x1="216" y1="264" x2="454" y2="264" stroke="#2e7d32" stroke-width="3"/>
+<circle cx="460" cy="264" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<text x="480" y="269" fill="#111111"><tspan font-weight="bold">Pin 21</tspan>  GPIO9 (MISO)</text>
+<text x="60" y="313" fill="#111111">CLK</text>
+<circle cx="210" cy="308" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<line x1="216" y1="308" x2="454" y2="308" stroke="#ef6c00" stroke-width="3"/>
+<circle cx="460" cy="308" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<text x="480" y="313" fill="#111111"><tspan font-weight="bold">Pin 23</tspan>  GPIO11 (SCLK)</text>
+<text x="60" y="357" fill="#111111">CS</text>
+<circle cx="210" cy="352" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<line x1="216" y1="352" x2="454" y2="352" stroke="#00838f" stroke-width="3"/>
+<circle cx="460" cy="352" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<text x="480" y="357" fill="#111111"><tspan font-weight="bold">Pin 24</tspan>  GPIO8 (CE0)</text>
+<text x="60" y="401" fill="#111111">GND</text>
+<circle cx="210" cy="396" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<line x1="216" y1="396" x2="454" y2="396" stroke="#212121" stroke-width="3"/>
+<circle cx="460" cy="396" r="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<text x="480" y="401" fill="#111111"><tspan font-weight="bold">Pin 6</tspan>  Ground</text>
+<text x="40" y="454" font-size="13" fill="#333333">Pin numbers are physical positions on the Raspberry Pi header. CS on pin 24 (CE0) is /dev/spidev0.0.</text>
+<text x="40" y="474" font-size="13" fill="#333333">For CE1 (/dev/spidev0.1), move CS to pin 26. MOSI is not used by the Lepton.</text>
+</svg>

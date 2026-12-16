@@ -1,4 +1,4 @@
-This example is meant for Raspberry Pi, Pi2, Pi3, PiZero, & Pi4 and has been tested with Raspbian.
+For the Raspberry Pi models and OS versions this example has been tested on, see [Tested hardware](../../README.md#tested-hardware).
 
 First enable the SPI and I2C interfaces on the Pi.
 ```
